@@ -55,7 +55,7 @@ make -j -f release.mk
 #include <Tracy.hpp>
 ```
 
-2. Use ZoneScoped to profile the time taken within a function:
+2. Use `ZoneScoped` to profile the time taken within a function:
 ```
 void func()
 {
