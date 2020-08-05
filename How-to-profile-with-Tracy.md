@@ -19,6 +19,7 @@ SET(KD_CONFIG_LINKS_PROJECT
 
 2. Tracy is disabled by default, with all markup compiled down to no-ops. To enable, compile your code with the `TRACY_ENABLE` define set to 1:
 ```
+// You'll need to use /DTRACY_ENABLE=1 instead on Windows.
 cmake -DKD_CMD_FLAGS="-DTRACY_ENABLE=1" ..
 make -j
 ```
